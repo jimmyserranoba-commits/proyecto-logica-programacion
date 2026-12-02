@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Página-1" id="DXUG8x_gR2vScXYe454w">
+    <mxGraphModel dx="1248" dy="1823" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;fontSize=22;verticalAlign=top;" value="JUEGO DEL AHORCADO&amp;nbsp;" vertex="1">
+          <mxGeometry height="510" width="420" x="612" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-38" edge="1" parent="1" source="guNHgv6cxZ_HTDSn2bs7-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="guNHgv6cxZ_HTDSn2bs7-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-39" edge="1" parent="1" source="guNHgv6cxZ_HTDSn2bs7-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="guNHgv6cxZ_HTDSn2bs7-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="JUGADOR&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="30" x="440" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#CCCCCC;fillStyle=solid;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;Iniciar partida&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="280" x="690" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#CCCCCC;fillStyle=solid;" value="&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Reiniciar o salir&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="700" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#CCCCCC;fillStyle=solid;" value="&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Ingresar letra&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="280" x="690" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#CCCCCC;fillStyle=solid;" value="&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Consultar estado y vidas&amp;nbsp;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="280" x="690" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-36" edge="1" parent="1" source="guNHgv6cxZ_HTDSn2bs7-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.033;entryY=0.638;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="guNHgv6cxZ_HTDSn2bs7-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="guNHgv6cxZ_HTDSn2bs7-37" edge="1" parent="1" source="guNHgv6cxZ_HTDSn2bs7-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="guNHgv6cxZ_HTDSn2bs7-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="OjOVrxEjr84S42JFe7yl" name="Página-2">
+    <mxGraphModel dx="1414" dy="1959" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="G38B2_7CIxnH3CcYB--5-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCCCCC;align=center;verticalAlign=top;" value="ARQUITECTURA DE SOFTWARE: JUEGO AHORCADO" vertex="1">
+          <mxGeometry height="670" width="390" x="277.5" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="G38B2_7CIxnH3CcYB--5-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;CAPA DE DATOS&lt;/b&gt;&lt;/p&gt;&lt;p dir=&quot;ltr&quot;&gt;&lt;/p&gt;&lt;ul&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Banco / Diccionario de palabras&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;&amp;nbsp;Selector de palabra aleatoria&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Registro temporal del estado de la partida&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="335" x="305" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="G38B2_7CIxnH3CcYB--5-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;p dir=&quot;ltr&quot;&gt;&lt;b&gt;CAPA DE PRESENTACIÓN (UI)&lt;/b&gt;&lt;/p&gt;&lt;p dir=&quot;ltr&quot;&gt;&lt;/p&gt;&lt;ul&gt;&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Pantalla / Consola del usuario&lt;/span&gt;&lt;/li&gt;&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Captura de letras y opciones del teclado&lt;/span&gt;&lt;/li&gt;&lt;li style=&quot;text-align: justify;&quot;&gt;Visualización del muñeco y guiones&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="335" x="305" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="G38B2_7CIxnH3CcYB--5-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=0;" value="&lt;div style=&quot;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;CAPA DE LÓGICA DE NEGOCIO&lt;/b&gt;&lt;/div&gt;&lt;p dir=&quot;ltr&quot; style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;/p&gt;&lt;ul&gt;&lt;li style=&quot;text-align: justify;&quot;&gt;Controlador del juego (Game Engine)&lt;/li&gt;&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;Validador de letras repetidas y acierto&lt;/span&gt;&lt;/li&gt;&lt;li style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Gestor de turnos, vidas (intentos) y condición de victoria/derrota&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h4 dir=&quot;ltr&quot;&gt;&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="160" width="335" x="305" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="G38B2_7CIxnH3CcYB--5-9" edge="1" parent="1" source="G38B2_7CIxnH3CcYB--5-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="G38B2_7CIxnH3CcYB--5-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="G38B2_7CIxnH3CcYB--5-10" edge="1" parent="1" source="G38B2_7CIxnH3CcYB--5-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="G38B2_7CIxnH3CcYB--5-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
