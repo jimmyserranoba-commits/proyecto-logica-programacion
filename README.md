@@ -1,10 +1,13 @@
-# Juego del Ahorcado
-
-## Descripción
-Aplicación de consola desarrollada para la asignatura **Lógica de Programación**. Implementa el clásico juego del ahorcado bajo una arquitectura en 3 capas, donde el jugador cuenta con 6 vidas iniciales para adivinar una palabra secreta antes de completar el dibujo del ahorcado.
+# El impacto de las nuevas tecnologías en la sociedad: Juego del Ahorcado en Python
 
 ## Integrante
 - **Jimmy Serrano Baño**
+
+## Fecha
+- Diciembre de 2026
+
+## Objetivo del sistema
+Desarrollar una aplicación interactiva en consola aplicando fundamentos de lógica de programación, estructuras de control y una arquitectura modular en tres capas, demostrando cómo el diseño de software estructurado permite construir soluciones tecnológicas mantenibles y escalables.
 
 ## Entorno de Desarrollo
 - **Lenguaje de programación:** Python 3
@@ -12,24 +15,23 @@ Aplicación de consola desarrollada para la asignatura **Lógica de Programació
 - **Control de versiones:** Git y GitHub
 
 ## Arquitectura del Sistema
-El proyecto está estructurado en tres capas principales:
-1. **Capa de Presentación (UI):** Gestiona la entrada y salida de datos por consola (captura de letras, mensajes, guiones y dibujo del ahorcado).
-2. **Capa de Lógica de Negocio (Game Engine):** Valida letras repetidas, verifica aciertos o desaciertos, descuenta vidas y evalúa las condiciones de victoria o derrota.
-3. **Capa de Datos:** Administra el diccionario de palabras predefinidas, selecciona la palabra secreta al azar y mantiene el estado temporal de la partida.
+El software separa sus responsabilidades en tres capas principales:
+1. **Capa de Presentación (`src/presentacion/consola.py`):** Gestiona la interacción por consola (captura de letras, visualización de guiones, vidas y reinicio).
+2. **Capa de Lógica de Negocio (`src/logica/motor_juego.py`):** Controla las 6 vidas iniciales, valida letras repetidas, comprueba aciertos/fallos y evalúa victoria o derrota.
+3. **Capa de Datos (`src/datos/palabras.py`):** Administra el banco de palabras predefinidas y selecciona una palabra al azar.
 
-## Funcionalidades Principales
-- **Iniciar partida:** Selección aleatoria de palabra, ocultamiento con guiones bajos y asignación de 6 vidas iniciales.
-- **Ingresar letra:** Captura de carácter con validación de letras repetidas y comprobación de pertenencia a la palabra.
-- **Consultar estado y vidas:** Visualización de letras acertadas, fallos cometidos, vidas restantes y avance del dibujo.
-- **Reiniciar o salir:** Opción para iniciar una nueva partida o cerrar el programa al ganar o perder.
+## Descripción de Funcionalidades
+- **Iniciar partida:** Selecciona una palabra aleatoria, la oculta con guiones bajos y asigna 6 vidas iniciales.
+- **Ingresar letra:** Valida que se ingrese un solo carácter alfabético, detecta letras repetidas y comprueba si pertenece a la palabra secreta.
+- **Consultar estado y vidas:** Muestra en tiempo real los aciertos, letras falladas y vidas restantes.
+- **Reiniciar o salir:** Permite comenzar una nueva partida o finalizar el programa al terminar.
 
 ## Estructura del Repositorio
 ```text
-├── docs/
-│   └── diagramas/          # Diagramas de flujo de las 4 funcionalidades
 ├── src/
-│   ├── presentacion/       # Capa de Presentación (UI / Consola)
-│   ├── logica/             # Capa de Lógica de Negocio (Game Engine)
-│   ├── datos/              # Capa de Datos (Diccionario y estado)
-│   └── main.py             # Punto de entrada del sistema
-└── README.md               # Documentación general del proyecto
+│   ├── datos/palabras.py
+│   ├── logica/motor_juego.py
+│   ├── presentacion/consola.py
+│   └── main.py
+├── Diagramas de flujo y arquitectura (.png / .drawio)
+└── README.md
